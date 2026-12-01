@@ -1,0 +1,40 @@
+clusters:
+  - name: edge-india-01
+    type: edge
+    region: india
+    resources: {cpu: "16", memory: "32Gi", gpu: "2"}
+    timeline:
+      - {hour: 8, cpuAvailable: "12", memoryAvailable: "24Gi", gpuAvailable: "2", connectivity: 97, workersAvailable: 4}
+      - {hour: 9, cpuAvailable: "12", memoryAvailable: "24Gi", gpuAvailable: "2", connectivity: 95, workersAvailable: 4}
+      - {hour: 10, cpuAvailable: "10", memoryAvailable: "20Gi", gpuAvailable: "2", connectivity: 92, workersAvailable: 4}
+      - {hour: 11, cpuAvailable: "8", memoryAvailable: "16Gi", gpuAvailable: "0", connectivity: 65, workersAvailable: 4}
+      - {hour: 12, cpuAvailable: "10", memoryAvailable: "20Gi", gpuAvailable: "2", connectivity: 94, workersAvailable: 4}
+      - {hour: 13, cpuAvailable: "12", memoryAvailable: "24Gi", gpuAvailable: "2", connectivity: 96, workersAvailable: 4}
+      - {hour: 14, cpuAvailable: "12", memoryAvailable: "24Gi", gpuAvailable: "2", connectivity: 97, workersAvailable: 4}
+      - {hour: 15, cpuAvailable: "10", memoryAvailable: "20Gi", gpuAvailable: "2", connectivity: 95, workersAvailable: 4}
+      - {hour: 16, cpuAvailable: "10", memoryAvailable: "20Gi", gpuAvailable: "2", connectivity: 94, workersAvailable: 4}
+
+  - name: cloud-india-01
+    type: cloud
+    region: india
+    resources: {cpu: "32", memory: "64Gi", gpu: "4"}
+    timeline:
+      - {hour: 8, cpuAvailable: "20", memoryAvailable: "40Gi", gpuAvailable: "4", connectivity: 100, workersAvailable: 8}
+      - {hour: 9, cpuAvailable: "18", memoryAvailable: "36Gi", gpuAvailable: "4", connectivity: 100, workersAvailable: 8}
+      - {hour: 10, cpuAvailable: "16", memoryAvailable: "32Gi", gpuAvailable: "3", connectivity: 100, workersAvailable: 8}
+      - {hour: 11, cpuAvailable: "14", memoryAvailable: "28Gi", gpuAvailable: "3", connectivity: 100, workersAvailable: 8}
+      - {hour: 12, cpuAvailable: "12", memoryAvailable: "24Gi", gpuAvailable: "2", connectivity: 100, workersAvailable: 8}
+      - {hour: 13, cpuAvailable: "20", memoryAvailable: "40Gi", gpuAvailable: "4", connectivity: 100, workersAvailable: 8}
+      - {hour: 14, cpuAvailable: "20", memoryAvailable: "40Gi", gpuAvailable: "4", connectivity: 100, workersAvailable: 8}
+      - {hour: 15, cpuAvailable: "18", memoryAvailable: "36Gi", gpuAvailable: "4", connectivity: 100, workersAvailable: 8}
+      - {hour: 16, cpuAvailable: "18", memoryAvailable: "36Gi", gpuAvailable: "4", connectivity: 100, workersAvailable: 8}
+  - name: cloud-singapore-01
+    type: cloud
+    region: singapore
+    resources: {cpu: "32", memory: "64Gi", gpu: "4"}
+    timeline:
+      - {hour: 8, cpuAvailable: "24", memoryAvailable: "48Gi", gpuAvailable: "4", connectivity: 100, workersAvailable: 8}
+      - {hour: 9, cpuAvailable: "24", memoryAvailable: "48Gi", gpuAvailable: "4", connectivity: 100, workersAvailable: 8}
+      - {hour: 10, cpuAvailable: "24", memoryAvailable: "48Gi", gpuAvailable: "4", connectivity: 100, workersAvailable: 8}
+      - {hour: 11, cpuAvailable: "24", memoryAvailable: "48Gi", gpuAvailable: "4", connectivity: 100, workersAvailable: 8}
+      - {hour: 12, cpuAvailable: "24", memoryAvailable: "48Gi", gpuAvailable: "4", connectivity: 100, workersAvailable: 8}

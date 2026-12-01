@@ -1,0 +1,7 @@
+policy:
+  name: india-edge-policy
+  allowedRegions: [india]
+  allowedClusterTypes: [edge, cloud]
+  minimumConnectivity: 90
+  allowEdge: true
+  maximumGPU: "4"

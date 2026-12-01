@@ -1,0 +1,11 @@
+workload:
+  name: distributed-training-job
+  resources: {cpu: "8", memory: "16Gi", gpu: "2"}
+  durationHours: 3
+  minAvailable: 2
+  priority: high
+  placement:
+    allowedRegions: [india]
+    allowedClusterTypes: [edge, cloud]
+    preferredCluster: edge-india-01
+  connectivity: {minimum: 90}
